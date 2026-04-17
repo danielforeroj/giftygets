@@ -14,7 +14,7 @@ export default function MarketingHomePage() {
           <h1 className="text-4xl font-black leading-tight sm:text-6xl">
             Wanted <span className="text-cyan">→</span> Won <span className="text-cyan">→</span> Wow
           </h1>
-          <p className="text-lg text-ink/85">Track gifts, verify real stock signals, and send paid alerts with confidence.</p>
+          <p className="text-lg text-ink/85">OnDuty deploys AI agents across web, WhatsApp, and Instagram to handle customer service, sales, and operational workflows in emerging markets.</p>
           <div className="flex flex-wrap gap-3">
             <Input placeholder="you@example.com" className="max-w-xs" />
             <Button>Join waitlist</Button>

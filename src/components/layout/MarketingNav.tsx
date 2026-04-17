@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { Button } from '@/components/ui/Button';
 
 export function MarketingNav() {
   return (
@@ -9,17 +8,23 @@ export function MarketingNav() {
           Gifty Gets
         </Link>
         <div className="hidden items-center gap-6 text-sm sm:flex">
+          <Link className="text-cyan" href="#features">
+            Features
+          </Link>
+          <Link className="text-cyan" href="/use-cases">
+            Use cases
+          </Link>
+          <Link className="text-cyan" href="/enterprise">
+            For enterprise
+          </Link>
           <Link className="text-cyan" href="/pricing">
             Pricing
           </Link>
-          <Link className="text-cyan" href="/privacy">
-            Privacy
+          <Link className="text-cyan" href="/auth/signin">
+            Login
           </Link>
-          <Link className="text-cyan" href="/terms">
-            Terms
-          </Link>
-          <Link href="/app/dashboard">
-            <Button>Open App</Button>
+          <Link className="text-cyan" href="/auth/signin">
+            Sign up for free
           </Link>
         </div>
       </nav>
